@@ -47,9 +47,10 @@ sem build nem `package.json`, servidos pelo `nginxinc/nginx-unprivileged` na por
 
 ## CI
 
-O check `sast` (`prefeitura-rio/actions/sast`: opengrep, grype, checkov e SonarQube)
-roda no PR e no push da `main`. Achado falso positivo se suprime com um comentário
-`NOSONAR` (ou `nosemgrep: <regra>`) na linha anterior, com o motivo.
+O check `sast` (`prefeitura-rio/actions/sast@master`: opengrep, grype e checkov) roda
+no PR e no push da `main`. Os achados aparecem no resumo do run; não acrescente achado
+novo. Para conferir localmente, rode o `checkov -d .` e o `opengrep scan --config p/default`
+antes e depois da mudança e compare.
 
 ## Regras
 
