@@ -8,4 +8,6 @@ COPY images /usr/share/nginx/html/images
 COPY links /usr/share/nginx/html/links
 COPY js /usr/share/nginx/html/js
 
+USER 101
+
 EXPOSE 8080
